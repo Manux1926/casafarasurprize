@@ -29,3 +29,4 @@
 .kp b{display:block;font-family:Archivo;font-size:26px;line-height:1.1}.kp span{font-size:13px;color:var(--muted);font-weight:600}.kp .best{background:#2a2e33;color:#fff}.kp .best span{color:#cfd3d7}
 .hubcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:14px 0}
 .hubcards a{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;text-decoration:none;color:var(--ink)}.hubcards a b{display:block;font-family:Archivo;font-size:17px;margin-bottom:4px}.hubcards a span{font-size:14px;color:var(--muted)}
+.pc .im img{width:82%;height:88%;object-fit:contain;mix-blend-mode:multiply}
